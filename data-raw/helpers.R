@@ -263,11 +263,11 @@ polish_subcortical <- function(atlas) {
   atlas |>
     ggseg.extra::atlas_simplify(keep = 0.3, exclude = "^cortex") |>
     ggseg.extra::atlas_smooth(smoothness = 0.4, exclude = "^cortex") |>
-    ggseg.extra::atlas_simplify(keep = 0.7, labels = "^cortex") |>
+    ggseg.extra::atlas_simplify(keep = 0.7, pattern = "^cortex") |>
     ggseg.extra::atlas_smooth(
       smoothness = 0.6,
       method = "chaikin",
-      labels = "^cortex"
+      pattern = "^cortex"
     ) |>
     context_first()
 }

@@ -50,7 +50,7 @@ atlases <- create_wholebrain_from_volume(
   atlas_name = "craddock200",
   output_dir = "data-raw/craddock200",
   projection_opts = list(registration = "header"),
-  labels = list(cortical = split$cortical, cerebellar = split$cerebellar),
+  force_type = list(cortical = split$cortical, cerebellar = split$cerebellar),
   subcortical_opts = list(decimate = 0.5),
   steps = 1:4,
   skip_existing = TRUE,
