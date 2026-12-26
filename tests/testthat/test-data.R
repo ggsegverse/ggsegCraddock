@@ -17,7 +17,7 @@ describe("craddock200_cortical", {
         show.legend = FALSE
       ) +
       ggplot2::scale_fill_manual(
-        values = craddock200_cortical()$palette,
+        values = ggseg.formats::atlas_palette(craddock200_cortical()),
         na.value = "grey"
       ) +
       ggplot2::theme_void()
@@ -88,7 +88,14 @@ describe("adhd200 atlases", {
         if (type == "cerebellar_atlas") {
           # A region sitting too deep to reach the SUIT surface has no
           # place on the flatmap, but still has its 3D vertices.
-          expect_true(all(labels %in% atlas()$data$vertices$label))
+          vertices <- ggseg.formats::atlas_vertices(atlas())
+          expect_true(all(labels %in% vertices$label))
+        } else if (type == "subcortical_atlas") {
+          # Three slabs cannot reach every 4 mm cluster; at most one parcel
+          # per atlas is 3D-only, and it still has its mesh.
+          expect_lte(length(ggseg.formats::atlas_undrawn(atlas())), 1)
+          meshes <- ggseg.formats::atlas_meshes(atlas())
+          expect_true(all(labels %in% meshes$label))
         } else {
           expect_true(all(labels %in% geom$label))
         }
@@ -147,7 +154,7 @@ describe("cerebellum is its own atlas", {
     local({
       name <- nm
       family <- families[[nm]]
-      parcel <- function(labels) sub("^(left|right|vermis)_", "", labels)
+      parcel <- function(labels) sub("^(left|right|midline)_", "", labels)
 
       it(paste(name, "keeps cerebellar parcels out of the subcortex"), {
         subcortical <- ggseg.formats::atlas_labels(family$subcortical())
@@ -159,7 +166,7 @@ describe("cerebellum is its own atlas", {
 
       it(paste(name, "names every cerebellar parcel by side"), {
         labels <- ggseg.formats::atlas_labels(family$cerebellar())
-        expect_true(all(grepl("^(left|right|vermis)_", labels)))
+        expect_true(all(grepl("^(left|right|midline)_", labels)))
       })
     })
   }

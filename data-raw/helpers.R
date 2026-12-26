@@ -276,9 +276,8 @@ polish_subcortical <- function(atlas) {
 
 # Functional clusters on a 4 mm grid are small patches in any one slice, so
 # a parcel reads as an isolated dot in the two slabs (axial_2, coronal_2)
-# that between them draw nearly every parcel. A third slab, the one adding
-# the most parcels those two miss (or, failing that, the busiest), shows the
-# clusters continuing from slice to slice.
+# that between them draw nearly every parcel. A third slab is added only
+# when those two miss a parcel, and it is the slab drawing most of them.
 keep_busiest_views <- function(atlas, base = c("axial_2", "coronal_2")) {
   pg <- ggseg.formats::atlas_polygons(atlas)
   parcels <- ggseg.formats::atlas_labels(atlas)
@@ -287,16 +286,11 @@ keep_busiest_views <- function(atlas, base = c("axial_2", "coronal_2")) {
     pg$label[vapply(pg$geometry, function(g) v %in% g$view, TRUE)]
   })
   missing <- setdiff(parcels, unlist(drawn_in[base]))
-  extra <- setdiff(views, base)
+  # axial_1 is the lowest slab, mostly cerebellum; it never earns the panel.
+  extra <- setdiff(views, c(base, "axial_1"))
   gain <- vapply(drawn_in[extra], function(x) length(intersect(x, missing)), 1L)
-  if (max(gain) == 0L) {
-    gain <- vapply(
-      drawn_in[extra],
-      function(x) length(intersect(x, parcels)),
-      1L
-    )
-  }
-  ggseg.formats::atlas_view_keep(atlas, c(base, names(which.max(gain))))
+  keep <- if (max(gain) > 0L) c(base, names(which.max(gain))) else base
+  ggseg.formats::atlas_view_keep(atlas, keep)
 }
 
 # ggseg paints the polygons in the order the geometry table holds them, and
