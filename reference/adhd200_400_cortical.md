@@ -23,9 +23,12 @@ Craddock RC, et al. (2012). *Human Brain Mapping*, 33(8):1914-1928.
 ## See also
 
 Other ggseg_atlases:
+[`adhd200_200_cerebellar()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_200_cerebellar.md),
 [`adhd200_200_cortical()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_200_cortical.md),
 [`adhd200_200_subcortical()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_200_subcortical.md),
+[`adhd200_400_cerebellar()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_400_cerebellar.md),
 [`adhd200_400_subcortical()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_400_subcortical.md),
+[`craddock200_cerebellar()`](https://ggseg.github.io/ggsegCraddock/reference/craddock200_cerebellar.md),
 [`craddock200_cortical()`](https://ggseg.github.io/ggsegCraddock/reference/craddock200_cortical.md),
 [`craddock200_subcortical()`](https://ggseg.github.io/ggsegCraddock/reference/craddock200_subcortical.md)
 
@@ -40,23 +43,23 @@ adhd200_400_cortical()
 #> 
 #> ── adhd200_400_cortical ggseg atlas ────────────────────────────────────────────
 #> Type: cortical
-#> Regions: 176
+#> Regions: 272
 #> Hemispheres: left, right
-#> Views: inferior, lateral, superior, medial
+#> Views: inferior, lateral, medial, superior
 #> Palette: ✔
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi      region          label
-#> 1  left region 0001 lh_region_0001
-#> 2  left region 0012 lh_region_0012
-#> 3  left region 0014 lh_region_0014
-#> 4  left region 0015 lh_region_0015
-#> 5  left region 0018 lh_region_0018
-#> 6  left region 0027 lh_region_0027
-#> 7  left region 0031 lh_region_0031
-#> 8  left region 0044 lh_region_0044
-#> 9  left region 0045 lh_region_0045
-#> 10 left region 0047 lh_region_0047
-#> ... with 191 more rows
+#>    hemi      region          label     display
+#> 1  left region 0001 lh_region_0001 region_0001
+#> 2  left region 0006 lh_region_0006 region_0006
+#> 3  left region 0008 lh_region_0008 region_0008
+#> 4  left region 0011 lh_region_0011 region_0011
+#> 5  left region 0012 lh_region_0012 region_0012
+#> 6  left region 0014 lh_region_0014 region_0014
+#> 7  left region 0015 lh_region_0015 region_0015
+#> 8  left region 0016 lh_region_0016 region_0016
+#> 9  left region 0020 lh_region_0020 region_0020
+#> 10 left region 0023 lh_region_0023 region_0023
+#> ... with 286 more rows
 ```

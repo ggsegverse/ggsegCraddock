@@ -1,7 +1,7 @@
 # ggsegCraddock
 
 Craddock and ADHD-200 spatially constrained spectral clustering
-parcellations for the ggseg ecosystem.
+parcellations for the ggsegverse.
 
 Craddock RC, James GA, Holtzheimer PE, Hu XP, & Mayberg HS (2012). A
 whole brain fMRI atlas generated via spatially constrained spectral
@@ -35,16 +35,20 @@ pak::pak("ggsegverse/ggsegCraddock")
 ``` r
 
 library(ggseg)
+library(ggseg.formats)
 library(ggsegCraddock)
 library(ggplot2)
 
+atlas <- craddock200_cortical()
+
 ggplot() +
   geom_brain(
-    atlas = craddock200_cortical(),
+    atlas = atlas,
     mapping = aes(fill = label),
     position = position_brain(hemi ~ view),
     show.legend = FALSE
   ) +
+  scale_fill_brain_manual(atlas_palette(atlas)) +
   theme_void()
 ```
 
@@ -54,29 +58,53 @@ ggplot() +
 
 ``` r
 
+atlas <- craddock200_subcortical()
+
 ggplot() +
   geom_brain(
-    atlas = craddock200_subcortical(),
+    atlas = atlas,
     mapping = aes(fill = label),
     position = position_brain(. ~ view),
     show.legend = FALSE
   ) +
+  scale_fill_brain_manual(atlas_palette(atlas)) +
   theme_void()
 ```
 
 ![](reference/figures/README-craddock200-subcortical-1.png)
 
+## Craddock 200 cerebellar
+
+``` r
+
+atlas <- craddock200_cerebellar()
+
+ggplot() +
+  geom_brain(
+    atlas = atlas,
+    mapping = aes(fill = label),
+    show.legend = FALSE
+  ) +
+  scale_fill_brain_manual(atlas_palette(atlas)) +
+  theme_void()
+```
+
+![](reference/figures/README-craddock200-cerebellar-1.png)
+
 ## ADHD-200 200 cortical
 
 ``` r
 
+atlas <- adhd200_200_cortical()
+
 ggplot() +
   geom_brain(
-    atlas = adhd200_200_cortical(),
+    atlas = atlas,
     mapping = aes(fill = label),
     position = position_brain(hemi ~ view),
     show.legend = FALSE
   ) +
+  scale_fill_brain_manual(atlas_palette(atlas)) +
   theme_void()
 ```
 
@@ -86,29 +114,53 @@ ggplot() +
 
 ``` r
 
+atlas <- adhd200_200_subcortical()
+
 ggplot() +
   geom_brain(
-    atlas = adhd200_200_subcortical(),
+    atlas = atlas,
     mapping = aes(fill = label),
     position = position_brain(. ~ view),
     show.legend = FALSE
   ) +
+  scale_fill_brain_manual(atlas_palette(atlas)) +
   theme_void()
 ```
 
 ![](reference/figures/README-adhd200-200-subcortical-1.png)
 
+## ADHD-200 200 cerebellar
+
+``` r
+
+atlas <- adhd200_200_cerebellar()
+
+ggplot() +
+  geom_brain(
+    atlas = atlas,
+    mapping = aes(fill = label),
+    show.legend = FALSE
+  ) +
+  scale_fill_brain_manual(atlas_palette(atlas)) +
+  theme_void()
+```
+
+![](reference/figures/README-adhd200-200-cerebellar-1.png)
+
 ## ADHD-200 400 cortical
 
 ``` r
 
+atlas <- adhd200_400_cortical()
+
 ggplot() +
   geom_brain(
-    atlas = adhd200_400_cortical(),
+    atlas = atlas,
     mapping = aes(fill = label),
     position = position_brain(hemi ~ view),
     show.legend = FALSE
   ) +
+  scale_fill_brain_manual(atlas_palette(atlas)) +
   theme_void()
 ```
 
@@ -118,17 +170,38 @@ ggplot() +
 
 ``` r
 
+atlas <- adhd200_400_subcortical()
+
 ggplot() +
   geom_brain(
-    atlas = adhd200_400_subcortical(),
+    atlas = atlas,
     mapping = aes(fill = label),
     position = position_brain(. ~ view),
     show.legend = FALSE
   ) +
+  scale_fill_brain_manual(atlas_palette(atlas)) +
   theme_void()
 ```
 
 ![](reference/figures/README-adhd200-400-subcortical-1.png)
+
+## ADHD-200 400 cerebellar
+
+``` r
+
+atlas <- adhd200_400_cerebellar()
+
+ggplot() +
+  geom_brain(
+    atlas = atlas,
+    mapping = aes(fill = label),
+    show.legend = FALSE
+  ) +
+  scale_fill_brain_manual(atlas_palette(atlas)) +
+  theme_void()
+```
+
+![](reference/figures/README-adhd200-400-cerebellar-1.png)
 
 ## Data source
 

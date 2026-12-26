@@ -1,8 +1,10 @@
 # Craddock 200 Cerebellar Parcellation
 
 Cerebellar regions from the Craddock 200-parcel spatially constrained
-spectral clustering parcellation (Craddock et al., 2012). Contains 2D
-polygon geometry and 3D meshes.
+spectral clustering parcellation (Craddock et al., 2012), drawn on the
+SUIT cerebellar flatmap. The parcellation covers the whole brain, so the
+parcels that fall in the cerebellum are separated out here rather than
+left among the subcortical structures.
 
 ## Usage
 
@@ -14,7 +16,7 @@ craddock200_cerebellar()
 
 A
 [ggseg.formats::ggseg_atlas](https://ggsegverse.github.io/ggseg.formats/reference/ggseg_atlas.html)
-object (subcortical).
+object (cerebellar).
 
 ## References
 
@@ -42,5 +44,26 @@ Other cerebellar_atlases:
 
 ``` r
 craddock200_cerebellar()
-#> Error in craddock200_cerebellar(): object '.craddock200_cerebellar' not found
+#> 
+#> ── craddock200_cerebellar ggseg atlas ──────────────────────────────────────────
+#> Type: cerebellar
+#> Regions: 17
+#> Hemispheres: left, right, midline
+#> Views: flatmap
+#> Palette: ✔
+#> Rendering: ✔ ggseg
+#> ✔ ggseg3d (vertices)
+#> ────────────────────────────────────────────────────────────────────────────────
+#>     hemi     region            label    display
+#> 1   left parcel 009  left_Parcel_009 Parcel_009
+#> 2  right parcel 010 right_Parcel_010 Parcel_010
+#> 3   left parcel 036  left_Parcel_036 Parcel_036
+#> 4  right parcel 041 right_Parcel_041 Parcel_041
+#> 5   left parcel 052  left_Parcel_052 Parcel_052
+#> 6  right parcel 077 right_Parcel_077 Parcel_077
+#> 7   left parcel 080  left_Parcel_080 Parcel_080
+#> 8  right parcel 086 right_Parcel_086 Parcel_086
+#> 9   left parcel 103  left_Parcel_103 Parcel_103
+#> 10 right parcel 118 right_Parcel_118 Parcel_118
+#> ... with 7 more rows
 ```

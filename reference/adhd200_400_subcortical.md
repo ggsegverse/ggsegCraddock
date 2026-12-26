@@ -22,9 +22,12 @@ Craddock RC, et al. (2012). *Human Brain Mapping*, 33(8):1914-1928.
 ## See also
 
 Other ggseg_atlases:
+[`adhd200_200_cerebellar()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_200_cerebellar.md),
 [`adhd200_200_cortical()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_200_cortical.md),
 [`adhd200_200_subcortical()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_200_subcortical.md),
+[`adhd200_400_cerebellar()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_400_cerebellar.md),
 [`adhd200_400_cortical()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_400_cortical.md),
+[`craddock200_cerebellar()`](https://ggseg.github.io/ggsegCraddock/reference/craddock200_cerebellar.md),
 [`craddock200_cortical()`](https://ggseg.github.io/ggsegCraddock/reference/craddock200_cortical.md),
 [`craddock200_subcortical()`](https://ggseg.github.io/ggsegCraddock/reference/craddock200_subcortical.md)
 
@@ -39,23 +42,23 @@ adhd200_400_subcortical()
 #> 
 #> ── adhd200_400_subcortical ggseg atlas ─────────────────────────────────────────
 #> Type: subcortical
-#> Regions: 72
+#> Regions: 36
 #> Hemispheres: NA
-#> Views: axial_1, axial_2, coronal_1, sagittal
+#> Views: axial_2, coronal_1, coronal_2
 #> Palette: ✔
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (meshes)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi      region       label
-#> 1  <NA> region 0003 region_0003
-#> 2  <NA> region 0004 region_0004
-#> 3  <NA> region 0006 region_0006
-#> 4  <NA> region 0008 region_0008
-#> 5  <NA> region 0011 region_0011
-#> 6  <NA> region 0020 region_0020
-#> 7  <NA> region 0023 region_0023
-#> 8  <NA> region 0024 region_0024
-#> 9  <NA> region 0025 region_0025
-#> 10 <NA> region 0026 region_0026
-#> ... with 62 more rows
+#>    hemi      region       label     display
+#> 1  <NA> region 0018 region_0018 region_0018
+#> 2  <NA> region 0030 region_0030 region_0030
+#> 3  <NA> region 0034 region_0034 region_0034
+#> 4  <NA> region 0035 region_0035 region_0035
+#> 5  <NA> region 0038 region_0038 region_0038
+#> 6  <NA> region 0045 region_0045 region_0045
+#> 7  <NA> region 0068 region_0068 region_0068
+#> 8  <NA> region 0080 region_0080 region_0080
+#> 9  <NA> region 0083 region_0083 region_0083
+#> 10 <NA> region 0085 region_0085 region_0085
+#> ... with 26 more rows
 ```

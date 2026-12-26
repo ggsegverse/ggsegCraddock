@@ -25,10 +25,13 @@ spatially constrained spectral clustering.
 ## See also
 
 Other ggseg_atlases:
+[`adhd200_200_cerebellar()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_200_cerebellar.md),
 [`adhd200_200_cortical()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_200_cortical.md),
 [`adhd200_200_subcortical()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_200_subcortical.md),
+[`adhd200_400_cerebellar()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_400_cerebellar.md),
 [`adhd200_400_cortical()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_400_cortical.md),
 [`adhd200_400_subcortical()`](https://ggseg.github.io/ggsegCraddock/reference/adhd200_400_subcortical.md),
+[`craddock200_cerebellar()`](https://ggseg.github.io/ggsegCraddock/reference/craddock200_cerebellar.md),
 [`craddock200_cortical()`](https://ggseg.github.io/ggsegCraddock/reference/craddock200_cortical.md)
 
 Other subcortical_atlases:
@@ -42,23 +45,23 @@ craddock200_subcortical()
 #> 
 #> ── craddock200_subcortical ggseg atlas ─────────────────────────────────────────
 #> Type: subcortical
-#> Regions: 15
+#> Regions: 19
 #> Hemispheres: NA
-#> Views: axial_1, axial_2, coronal_1, sagittal
+#> Views: axial_2, coronal_2
 #> Palette: ✔
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (meshes)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi     region      label
-#> 1  <NA> parcel 018 Parcel_018
-#> 2  <NA> parcel 041 Parcel_041
-#> 3  <NA> parcel 045 Parcel_045
-#> 4  <NA> parcel 047 Parcel_047
-#> 5  <NA> parcel 067 Parcel_067
-#> 6  <NA> parcel 083 Parcel_083
-#> 7  <NA> parcel 091 Parcel_091
-#> 8  <NA> parcel 103 Parcel_103
-#> 9  <NA> parcel 139 Parcel_139
-#> 10 <NA> parcel 152 Parcel_152
-#> ... with 5 more rows
+#>    hemi     region      label    display
+#> 1  <NA> parcel 015 Parcel_015 Parcel_015
+#> 2  <NA> parcel 018 Parcel_018 Parcel_018
+#> 3  <NA> parcel 030 Parcel_030 Parcel_030
+#> 4  <NA> parcel 037 Parcel_037 Parcel_037
+#> 5  <NA> parcel 045 Parcel_045 Parcel_045
+#> 6  <NA> parcel 047 Parcel_047 Parcel_047
+#> 7  <NA> parcel 048 Parcel_048 Parcel_048
+#> 8  <NA> parcel 067 Parcel_067 Parcel_067
+#> 9  <NA> parcel 068 Parcel_068 Parcel_068
+#> 10 <NA> parcel 084 Parcel_084 Parcel_084
+#> ... with 9 more rows
 ```
