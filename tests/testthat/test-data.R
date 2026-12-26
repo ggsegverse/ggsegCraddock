@@ -17,7 +17,7 @@ describe("craddock200_cortical", {
         show.legend = FALSE
       ) +
       ggplot2::scale_fill_manual(
-        values = craddock200_cortical()$palette,
+        values = ggseg.formats::atlas_palette(craddock200_cortical()),
         na.value = "grey"
       ) +
       ggplot2::theme_void()
