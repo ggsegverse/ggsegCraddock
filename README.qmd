@@ -25,7 +25,7 @@ knitr::opts_chunk$set(
 <!-- badges: end -->
 
 Craddock and ADHD-200 spatially constrained spectral clustering parcellations
-for the ggseg ecosystem.
+for the ggsegverse.
 
 Craddock RC, James GA, Holtzheimer PE, Hu XP, & Mayberg HS (2012). A whole
 brain fMRI atlas generated via spatially constrained spectral clustering.
@@ -59,87 +59,65 @@ pak::pak("ggsegverse/ggsegCraddock")
 ```{r}
 #| label: craddock200-cortical
 library(ggseg)
+library(ggseg.formats)
 library(ggsegCraddock)
-library(ggplot2)
-
-ggplot() +
-  geom_brain(
-    atlas = craddock200_cortical(),
-    mapping = aes(fill = label),
-    position = position_brain(hemi ~ view),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(craddock200_cortical())
 ```
 
 ## Craddock 200 subcortical
 
 ```{r}
 #| label: craddock200-subcortical
-ggplot() +
-  geom_brain(
-    atlas = craddock200_subcortical(),
-    mapping = aes(fill = label),
-    position = position_brain(. ~ view),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(craddock200_subcortical())
+```
+
+## Craddock 200 cerebellar
+
+```{r}
+#| label: craddock200-cerebellar
+plot(craddock200_cerebellar())
 ```
 
 ## ADHD-200 200 cortical
 
 ```{r}
 #| label: adhd200-200-cortical
-ggplot() +
-  geom_brain(
-    atlas = adhd200_200_cortical(),
-    mapping = aes(fill = label),
-    position = position_brain(hemi ~ view),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(adhd200_200_cortical())
 ```
 
 ## ADHD-200 200 subcortical
 
 ```{r}
 #| label: adhd200-200-subcortical
-ggplot() +
-  geom_brain(
-    atlas = adhd200_200_subcortical(),
-    mapping = aes(fill = label),
-    position = position_brain(. ~ view),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(adhd200_200_subcortical())
+```
+
+## ADHD-200 200 cerebellar
+
+```{r}
+#| label: adhd200-200-cerebellar
+plot(adhd200_200_cerebellar())
 ```
 
 ## ADHD-200 400 cortical
 
 ```{r}
 #| label: adhd200-400-cortical
-ggplot() +
-  geom_brain(
-    atlas = adhd200_400_cortical(),
-    mapping = aes(fill = label),
-    position = position_brain(hemi ~ view),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(adhd200_400_cortical())
 ```
 
 ## ADHD-200 400 subcortical
 
 ```{r}
 #| label: adhd200-400-subcortical
-ggplot() +
-  geom_brain(
-    atlas = adhd200_400_subcortical(),
-    mapping = aes(fill = label),
-    position = position_brain(. ~ view),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(adhd200_400_subcortical())
+```
+
+## ADHD-200 400 cerebellar
+
+```{r}
+#| label: adhd200-400-cerebellar
+plot(adhd200_400_cerebellar())
 ```
 
 ## Data source
