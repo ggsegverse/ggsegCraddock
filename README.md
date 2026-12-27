@@ -7,7 +7,7 @@
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/ggsegverse/ggsegCraddock/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegCraddock/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggseg.r-universe.dev/badges/ggsegCraddock.png)](https://ggseg.r-universe.dev/ggsegCraddock)
+[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegCraddock.png)](https://ggsegverse.r-universe.dev/ggsegCraddock)
 <!-- badges: end -->
 
 Craddock and ADHD-200 spatially constrained spectral clustering
@@ -20,11 +20,11 @@ clustering. *Human Brain Mapping*, 33(8), 1914-1928.
 ## Installation
 
 We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
 
 ``` r
 options(repos = c(
-  ggseg = "https://ggseg.r-universe.dev",
+  ggsegverse = "https://ggsegverse.r-universe.dev",
   CRAN = "https://cloud.r-project.org"
 ))
 
