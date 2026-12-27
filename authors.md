@@ -12,12 +12,12 @@ Source:
 
 Mowinckel A (2026). *ggsegCraddock: Craddock Functional Parcellations
 for the 'ggseg' Ecosystem*. R package version 2.0.0,
-<https://github.com/ggsegverse/ggsegCraddock>.
+<https://ggsegverse.github.io/ggsegCraddock/>.
 
     @Manual{,
       title = {ggsegCraddock: Craddock Functional Parcellations for the 'ggseg' Ecosystem},
       author = {Athanasia Mo Mowinckel},
       year = {2026},
       note = {R package version 2.0.0},
-      url = {https://github.com/ggsegverse/ggsegCraddock},
+      url = {https://ggsegverse.github.io/ggsegCraddock/},
     }
