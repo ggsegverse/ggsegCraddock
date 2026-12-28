@@ -1,3 +1,7 @@
+# ggsegCraddock 2.0.1
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegCraddock 2.0.0
 
 - All nine atlases are rebuilt with the current ggseg.extra pipeline as S7
