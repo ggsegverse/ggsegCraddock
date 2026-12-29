@@ -29,9 +29,10 @@ Remotes:
     ggsegverse/ggseg,
     ggsegverse/ggseg.formats,
     ggsegverse/ggseg3d
-URL: https://github.com/ggsegverse/ggsegCraddock
+URL: https://ggsegverse.github.io/ggsegCraddock/, https://github.com/ggsegverse/ggsegCraddock
 BugReports: https://github.com/ggsegverse/ggsegCraddock/issues
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
 Config/testthat/edition: 3
 LazyData: true
+Config/Needs/website: ggsegverse/ggseg.docs
