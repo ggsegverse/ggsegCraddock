@@ -41,7 +41,7 @@ for (res in c(200, 400)) {
     atlas_name = paste0("adhd200_", res),
     output_dir = "data-raw",
     projection_opts = list(registration = "header"),
-    labels = list(cortical = split$cortical, cerebellar = split$cerebellar),
+    force_type = list(cortical = split$cortical, cerebellar = split$cerebellar),
     subcortical_opts = list(decimate = 0.5),
     steps = 1:4,
     skip_existing = TRUE,
