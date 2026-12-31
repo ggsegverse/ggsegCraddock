@@ -55,16 +55,16 @@ craddock200_cortical()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi     region         label    display
-#> 1  left parcel 001 lh_Parcel_001 Parcel_001
-#> 2  left parcel 002 lh_Parcel_002 Parcel_002
-#> 3  left parcel 004 lh_Parcel_004 Parcel_004
-#> 4  left parcel 005 lh_Parcel_005 Parcel_005
-#> 5  left parcel 008 lh_Parcel_008 Parcel_008
-#> 6  left parcel 011 lh_Parcel_011 Parcel_011
-#> 7  left parcel 013 lh_Parcel_013 Parcel_013
-#> 8  left parcel 016 lh_Parcel_016 Parcel_016
-#> 9  left parcel 019 lh_Parcel_019 Parcel_019
-#> 10 left parcel 020 lh_Parcel_020 Parcel_020
+#>    hemi region         label    display
+#> 1  left    001 lh_Parcel_001 Parcel 001
+#> 2  left    002 lh_Parcel_002 Parcel 002
+#> 3  left    004 lh_Parcel_004 Parcel 004
+#> 4  left    005 lh_Parcel_005 Parcel 005
+#> 5  left    008 lh_Parcel_008 Parcel 008
+#> 6  left    011 lh_Parcel_011 Parcel 011
+#> 7  left    013 lh_Parcel_013 Parcel 013
+#> 8  left    016 lh_Parcel_016 Parcel 016
+#> 9  left    019 lh_Parcel_019 Parcel 019
+#> 10 left    020 lh_Parcel_020 Parcel 020
 #> ... with 173 more rows
 ```

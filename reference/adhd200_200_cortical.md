@@ -50,16 +50,16 @@ adhd200_200_cortical()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi      region          label     display
-#> 1  left region 0013 lh_region_0013 region_0013
-#> 2  left region 0015 lh_region_0015 region_0015
-#> 3  left region 0016 lh_region_0016 region_0016
-#> 4  left region 0017 lh_region_0017 region_0017
-#> 5  left region 0021 lh_region_0021 region_0021
-#> 6  left region 0026 lh_region_0026 region_0026
-#> 7  left region 0027 lh_region_0027 region_0027
-#> 8  left region 0028 lh_region_0028 region_0028
-#> 9  left region 0032 lh_region_0032 region_0032
-#> 10 left region 0036 lh_region_0036 region_0036
+#>    hemi region          label     display
+#> 1  left   0013 lh_region_0013 Region 0013
+#> 2  left   0015 lh_region_0015 Region 0015
+#> 3  left   0016 lh_region_0016 Region 0016
+#> 4  left   0017 lh_region_0017 Region 0017
+#> 5  left   0021 lh_region_0021 Region 0021
+#> 6  left   0026 lh_region_0026 Region 0026
+#> 7  left   0027 lh_region_0027 Region 0027
+#> 8  left   0028 lh_region_0028 Region 0028
+#> 9  left   0032 lh_region_0032 Region 0032
+#> 10 left   0036 lh_region_0036 Region 0036
 #> ... with 156 more rows
 ```

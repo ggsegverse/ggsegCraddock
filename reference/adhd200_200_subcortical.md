@@ -49,16 +49,16 @@ adhd200_200_subcortical()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (meshes)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi      region       label     display
-#> 1  <NA> region 0001 region_0001 region_0001
-#> 2  <NA> region 0008 region_0008 region_0008
-#> 3  <NA> region 0014 region_0014 region_0014
-#> 4  <NA> region 0031 region_0031 region_0031
-#> 5  <NA> region 0033 region_0033 region_0033
-#> 6  <NA> region 0040 region_0040 region_0040
-#> 7  <NA> region 0045 region_0045 region_0045
-#> 8  <NA> region 0046 region_0046 region_0046
-#> 9  <NA> region 0054 region_0054 region_0054
-#> 10 <NA> region 0067 region_0067 region_0067
+#>    hemi region       label     display
+#> 1  <NA>   0001 region_0001 Region 0001
+#> 2  <NA>   0008 region_0008 Region 0008
+#> 3  <NA>   0014 region_0014 Region 0014
+#> 4  <NA>   0031 region_0031 Region 0031
+#> 5  <NA>   0033 region_0033 Region 0033
+#> 6  <NA>   0040 region_0040 Region 0040
+#> 7  <NA>   0045 region_0045 Region 0045
+#> 8  <NA>   0046 region_0046 Region 0046
+#> 9  <NA>   0054 region_0054 Region 0054
+#> 10 <NA>   0067 region_0067 Region 0067
 #> ... with 6 more rows
 ```

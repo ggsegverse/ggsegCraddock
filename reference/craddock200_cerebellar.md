@@ -54,16 +54,16 @@ craddock200_cerebellar()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>     hemi     region            label    display
-#> 1   left parcel 009  left_Parcel_009 Parcel_009
-#> 2  right parcel 010 right_Parcel_010 Parcel_010
-#> 3   left parcel 036  left_Parcel_036 Parcel_036
-#> 4  right parcel 041 right_Parcel_041 Parcel_041
-#> 5   left parcel 052  left_Parcel_052 Parcel_052
-#> 6  right parcel 077 right_Parcel_077 Parcel_077
-#> 7   left parcel 080  left_Parcel_080 Parcel_080
-#> 8  right parcel 086 right_Parcel_086 Parcel_086
-#> 9   left parcel 103  left_Parcel_103 Parcel_103
-#> 10 right parcel 118 right_Parcel_118 Parcel_118
+#>     hemi region            label    display
+#> 1   left    009  left_Parcel_009 Parcel 009
+#> 2  right    010 right_Parcel_010 Parcel 010
+#> 3   left    036  left_Parcel_036 Parcel 036
+#> 4  right    041 right_Parcel_041 Parcel 041
+#> 5   left    052  left_Parcel_052 Parcel 052
+#> 6  right    077 right_Parcel_077 Parcel 077
+#> 7   left    080  left_Parcel_080 Parcel 080
+#> 8  right    086 right_Parcel_086 Parcel 086
+#> 9   left    103  left_Parcel_103 Parcel 103
+#> 10 right    118 right_Parcel_118 Parcel 118
 #> ... with 7 more rows
 ```

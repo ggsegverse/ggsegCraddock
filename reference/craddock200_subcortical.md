@@ -52,16 +52,16 @@ craddock200_subcortical()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (meshes)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi     region      label    display
-#> 1  <NA> parcel 015 Parcel_015 Parcel_015
-#> 2  <NA> parcel 018 Parcel_018 Parcel_018
-#> 3  <NA> parcel 030 Parcel_030 Parcel_030
-#> 4  <NA> parcel 037 Parcel_037 Parcel_037
-#> 5  <NA> parcel 045 Parcel_045 Parcel_045
-#> 6  <NA> parcel 047 Parcel_047 Parcel_047
-#> 7  <NA> parcel 048 Parcel_048 Parcel_048
-#> 8  <NA> parcel 067 Parcel_067 Parcel_067
-#> 9  <NA> parcel 068 Parcel_068 Parcel_068
-#> 10 <NA> parcel 084 Parcel_084 Parcel_084
+#>    hemi region      label    display
+#> 1  <NA>    015 Parcel_015 Parcel 015
+#> 2  <NA>    018 Parcel_018 Parcel 018
+#> 3  <NA>    030 Parcel_030 Parcel 030
+#> 4  <NA>    037 Parcel_037 Parcel 037
+#> 5  <NA>    045 Parcel_045 Parcel 045
+#> 6  <NA>    047 Parcel_047 Parcel 047
+#> 7  <NA>    048 Parcel_048 Parcel 048
+#> 8  <NA>    067 Parcel_067 Parcel 067
+#> 9  <NA>    068 Parcel_068 Parcel 068
+#> 10 <NA>    084 Parcel_084 Parcel 084
 #> ... with 9 more rows
 ```

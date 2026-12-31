@@ -50,16 +50,16 @@ adhd200_400_cerebellar()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>     hemi      region             label     display
-#> 1  right region 0003 right_region_0003 region_0003
-#> 2  right region 0007 right_region_0007 region_0007
-#> 3  right region 0019 right_region_0019 region_0019
-#> 4   left region 0036  left_region_0036 region_0036
-#> 5  right region 0039 right_region_0039 region_0039
-#> 6  right region 0042 right_region_0042 region_0042
-#> 7   left region 0043  left_region_0043 region_0043
-#> 8   left region 0046  left_region_0046 region_0046
-#> 9  right region 0057 right_region_0057 region_0057
-#> 10  left region 0067  left_region_0067 region_0067
+#>     hemi region             label     display
+#> 1  right   0003 right_region_0003 Region 0003
+#> 2  right   0007 right_region_0007 Region 0007
+#> 3  right   0019 right_region_0019 Region 0019
+#> 4   left   0036  left_region_0036 Region 0036
+#> 5  right   0039 right_region_0039 Region 0039
+#> 6  right   0042 right_region_0042 Region 0042
+#> 7   left   0043  left_region_0043 Region 0043
+#> 8   left   0046  left_region_0046 Region 0046
+#> 9  right   0057 right_region_0057 Region 0057
+#> 10  left   0067  left_region_0067 Region 0067
 #> ... with 33 more rows
 ```
